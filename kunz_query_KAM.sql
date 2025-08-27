@@ -2,7 +2,7 @@
 
 WITH gpatable AS (
 SELECT master_person_index, 
-    MAX(cumulative_gpa) AS gpa_grad
+    MAX(cumulative_gpa) AS gpa_grad_1
 FROM usbe_t1v_student_enrollment_di
 WHERE grade_level = '12'
 GROUP BY master_person_index
